@@ -1,0 +1,20 @@
+{
+  "name": "dawwen",
+  "interface": {
+    "displayName": "Dawwen"
+  },
+  "plugins": [
+    {
+      "name": "dawwen",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dawwen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    }
+  ]
+}

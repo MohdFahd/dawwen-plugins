@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "dawwen": {
+      "type": "streamable-http",
+      "url": "https://dawwen.vercel.app/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationUrl": "https://dawwen.vercel.app/authorize",
+            "tokenUrl": "https://dawwen.vercel.app/token",
+            "registrationUrl": "https://dawwen.vercel.app/register",
+            "baseScopes": []
+          }
+        }
+      }
+    }
+  }
+}
