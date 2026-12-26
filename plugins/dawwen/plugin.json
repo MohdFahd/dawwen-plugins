@@ -26,7 +26,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "دون",
+        "displayName": "Dawwen",
         "shortDescription": "Your expenses and budget",
         "longDescription": "Dawwen (دوّن) is a personal expense tracker in Arabic and English. The Android app records your spending and income from your bank's text messages and from what you type; this plugin lets you ask about those records and keep them in order by chatting.\n\nWith Dawwen linked, you can:\n• Ask what you spent or received in any period, by category, shop or account.\n• See what you have in each bank account, wallet and cash, one figure per currency. Different currencies are never added together.\n• Record an expense or income in a sentence, or send a picture of a receipt to record it with the list of what was bought.\n• Correct or remove a transaction, or move it to another account.\n• Set monthly budgets and see what is left of them.\n• Follow bills and subscriptions, and savings goals.\n• Sort out bank messages waiting for an answer, and find transactions that were left out.\n• Get a report as a page or an Excel file.\n\nChanges you ask for are made in your records at once and show in the app.\n\nDawwen is for keeping records only: it never sends or receives money, connects to a bank, or gives investment advice. Your records stay on your phone and in your own Google Drive; Dawwen keeps no copy.\n\nFor whom: people who want to know where their money goes, especially those dealing in more than one currency. Limitations: your own records need the Dawwen app on an Android phone with the assistant link switched on, and only the phone can read bank messages.",
         "developerName": "Dawwen",
