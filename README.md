@@ -65,11 +65,11 @@ your records". Sign in here with the same Google account.
 | `set_currency` | changes | Adds a currency to the user's list (on: true) or takes it off (on: false). |
 | `list_banks` | reads | The banks and wallets whose messages Dawwen has seen: whether each is still read, the currency assumed when its message names none, and how many of its messages are recorded or waiting. |
 | `set_bank` | changes | Stops or resumes reading one bank's or wallet's messages, or sets the currency assumed for its messages that name none. |
-| `get_settings` | reads | The user's name and birth date, the day of the month their month starts on (their salary day), their language and the categories they made. |
+| `get_settings` | reads | How Dawwen is set up for this user: the name it greets them by, the day of the month their budget month starts on, the language of the app and the spending categories they added. |
 | `update_settings` | changes | Changes the user's name, birth date, or the day their month starts on (1 to 31; periods, budgets and "this month" follow it). |
 | `import_bank_messages` | changes | Asks the user's phone to read the bank messages it received in a span of days (default: the last 30) and record them. |
 | `import_status` | reads | Whether the phone has carried out the last import_bank_messages, and what came of it: how many messages were read, recorded as transactions, left waiting for the user's answer, already known, or skipped as not about money. |
-| `list_messages` | reads | The original bank messages behind the records, word for word, newest first, each with what Dawwen read from it (amount, direction, party, balance after). |
+| `list_messages` | reads | Lists the text of the bank messages that Dawwen recorded as transactions or that wait for the user's answer, newest first, each with what was read from it (amount, direction, party, balance after). |
 | `list_unrecorded_messages` | reads | Messages from the user's banks and wallets that Dawwen read and did NOT record as transactions, word for word, newest first, each with why it was left out (advert, no amount found, a kind the user once refused) and what the reader makes of it now, if anything. |
 | `record_unrecorded_message` | changes | Records one message from list_unrecorded_messages as a transaction, once the user agreed it is a real money movement. |
 | `dismiss_unrecorded_messages` | changes | Puts away messages from list_unrecorded_messages that are indeed not transactions, so they are not shown again: a list of ids, or everything left out from one sender. |
